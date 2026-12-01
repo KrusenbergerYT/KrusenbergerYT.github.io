@@ -1,2 +1,2 @@
 # krusenberger.github.io
-Webseite von Krusenberger
+Dies ist die Webseite von Krusenberger. Selbst programmiert und erbitte, es nicht zu klauen
